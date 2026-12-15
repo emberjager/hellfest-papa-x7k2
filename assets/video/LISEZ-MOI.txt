@@ -1,0 +1,3 @@
+Dépose ici ta vidéo, nommée exactement : video-revelation.mp4
+Format conseillé : MP4 (H.264 + AAC), 720p ou 1080p, moins de 25 Mo.
+(Facultatif) une image d'aperçu : affiche.jpg, puis renseigne-la dans config.js.
